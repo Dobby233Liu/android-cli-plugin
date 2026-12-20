@@ -1,0 +1,16 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Android CLI",
+      "description": "Core tools and knowledge required to develop for Android.",
+      "skills": [
+        "android-cli"
+      ]
+    }
+  ],
+  "paths": [
+    "./plugins/android-cli-codex-public/skills"
+  ]
+}
